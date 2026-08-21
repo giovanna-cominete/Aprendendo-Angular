@@ -8,6 +8,8 @@ import { ComunicacaoComponentes } from './pages/comunicacao-componentes/comunica
 import { ControlFlow } from './pages/control-flow/control-flow';
 import { Responsividade } from './pages/responsividade/responsividade';
 import { webSocket } from 'rxjs/webSocket';
+import { DataBindingAtividade } from './pages/data-binding-atividade/data-binding-atividade';
+import { EventBinding } from './pages/event-binding/event-binding';
 
 export const routes: Routes = [
 
@@ -28,6 +30,10 @@ export const routes: Routes = [
             component:DataBinding
         },
         {
+            path:'data-binding-atividade',
+            component:DataBindingAtividade
+        },
+        {
             path:'comunicacao-componenetes',
             component:ComunicacaoComponentes
         },
@@ -42,6 +48,10 @@ export const routes: Routes = [
         {
             path:'web-socket',
             component:WebSocket
+        },
+        {
+            path:'event-binding',
+            component:EventBinding
         }
     ]
 }

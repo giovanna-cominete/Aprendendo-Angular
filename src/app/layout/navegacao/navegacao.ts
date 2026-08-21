@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-navegacao',
-  imports: [],
+  imports: [RouterModule],
   templateUrl: './navegacao.html',
   styleUrl: './navegacao.css',
 })

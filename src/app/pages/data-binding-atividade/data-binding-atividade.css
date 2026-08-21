@@ -1,0 +1,9 @@
+.estilo{
+    background-image: url(../../assets/imagens/nuvens.avif);
+    color: aliceblue;
+    padding: 10px;
+}
+.tamanho{
+    margin-right: 20%;
+    margin-left: 20%;
+}
